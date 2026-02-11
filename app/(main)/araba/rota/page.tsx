@@ -1,4 +1,5 @@
 import { PageContainer } from '@/components/layout';
+import { RouteMapWithPOIsClient } from '@/components/map';
 import { Card } from '@/components/ui';
 import { ROUTES } from '@/lib/constants';
 import {
@@ -45,6 +46,20 @@ export default async function ArabaRotaPage({ searchParams }: Props) {
           Önerilen dinlenme tesisleri ve görülecek yerler.
         </p>
       </div>
+
+      <section className="mb-6" aria-label="Harita">
+        <h2 className="font-medium text-zinc-900 dark:text-zinc-100 mb-3 text-sm uppercase tracking-wide">
+          Harita
+        </h2>
+        <RouteMapWithPOIsClient restStops={restStops} pois={pois} />
+      </section>
+
+      <section className="mb-6" aria-label="Harita">
+        <h2 className="font-medium text-zinc-900 dark:text-zinc-100 mb-3 text-sm uppercase tracking-wide">
+          Harita
+        </h2>
+        <RouteMapWithPOIsClient restStops={restStops} pois={pois} />
+      </section>
 
       <section className="mb-8" aria-labelledby="tesisler-heading">
         <h2 id="tesisler-heading" className="font-medium text-zinc-900 dark:text-zinc-100 mb-3 text-sm uppercase tracking-wide">
