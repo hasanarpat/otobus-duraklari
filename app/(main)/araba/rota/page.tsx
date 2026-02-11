@@ -52,13 +52,13 @@ export default async function ArabaRotaPage({ searchParams }: Props) {
           Harita
         </h2>
         <RouteMapWithPOIsClient restStops={restStops} pois={pois} />
-      </section>
-
-      <section className="mb-6" aria-label="Harita">
-        <h2 className="font-medium text-zinc-900 dark:text-zinc-100 mb-3 text-sm uppercase tracking-wide">
-          Harita
-        </h2>
-        <RouteMapWithPOIsClient restStops={restStops} pois={pois} />
+        <Link
+          href={`/araba/rota/harita?from=${encodeURIComponent(fromDecoded)}&to=${encodeURIComponent(toDecoded)}`}
+          className="mt-3 flex items-center justify-center gap-2 rounded-xl border-2 border-dashed border-zinc-300 py-4 text-sm font-medium text-zinc-700 transition-colors hover:border-emerald-400 hover:bg-emerald-50 hover:text-emerald-800 dark:border-zinc-600 dark:text-zinc-300 dark:hover:border-emerald-600 dark:hover:bg-emerald-950/30 dark:hover:text-emerald-300"
+        >
+          <span aria-hidden>🗺</span>
+          Tam sayfa harita
+        </Link>
       </section>
 
       <section className="mb-8" aria-labelledby="tesisler-heading">
